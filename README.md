@@ -1,8 +1,9 @@
 # 5_algorithms — Numerical Equation Solver
 
 A Numerical Methods (Math 3) project: solve `f(x) = 0` with classical root-finding
-algorithms and solve linear systems `Ax = b` with the Gauss methods. Includes a
-bonus web UI (Next.js) that talks to a Python FastAPI backend.
+algorithms, fit a least-squares line, and solve linear systems `Ax = b` with the
+Gauss-Jacobi method. Includes a bonus web UI (Next.js) that talks to a Python
+FastAPI backend.
 
 ## Features
 
@@ -14,10 +15,12 @@ bonus web UI (Next.js) that talks to a Python FastAPI backend.
   returns the fitted line, slope, intercept and R².
 - Client-side validation before the request is sent (interval order, positive
   tolerance, positive integer max iterations, square system, data pairs, etc.).
-- Result card: approximate root / solution vector, number of iterations
-  (or operations), final error, method used.
-- Collapsible steps table with one row per iteration (columns depend on the method).
-- An SVG plot of `f(x)` with the root marked (root-finding methods only).
+- Result card: approximate root / solution vector / regression coefficients,
+  number of iterations or data points, final error or RMSE, method used.
+- Collapsible steps table with one row per iteration or data point (columns
+  depend on the method).
+- An SVG plot of `f(x)` with the root marked, or a scatter plot with the fitted
+  regression line.
 - Backend error messages are surfaced in a red error box.
 - Responsive layout (single column on mobile) with automatic dark mode.
 
