@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import math
 
-from .common import SolverError, finite
+from shared.common import SolverError, finite
 
 
 def modified_secant(f, x0, delta, tol, max_iter):

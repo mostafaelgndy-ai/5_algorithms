@@ -9,11 +9,11 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
-from functions.common import SolverError
-from functions.equation import InvalidEquation, make_function
+from shared.common import SolverError
+from shared.equation import InvalidEquation, make_function
 from functions.gauss_jacobi import gauss_jacobi
 from functions.linear_regression import linear_regression
-from functions.matrix import parse_system
+from shared.matrix import parse_system
 from functions.bisection import bisection
 from functions.modified_secant import modified_secant
 from functions.secant import secant

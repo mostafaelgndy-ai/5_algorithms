@@ -5,8 +5,8 @@ from __future__ import annotations
 
 from typing import Any
 
-from .common import SolverError
-from .matrix import split_system
+from shared.common import SolverError
+from shared.matrix import split_system
 
 
 def gauss_jacobi(matrix: list[list[float]], tol: float, max_iter: int) -> dict[str, Any]:

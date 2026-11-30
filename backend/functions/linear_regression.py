@@ -5,7 +5,7 @@ from __future__ import annotations
 import math
 from typing import Any
 
-from .common import SolverError
+from shared.common import SolverError
 
 
 def linear_regression(points: list[list[float]]) -> dict[str, Any]:

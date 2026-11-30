@@ -7,7 +7,7 @@ from typing import Any
 
 import math
 
-from .common import SolverError, finite
+from shared.common import SolverError, finite
 
 
 def secant(f, x0: float, x1: float, tol: float, max_iter: int) -> dict[str, Any]:

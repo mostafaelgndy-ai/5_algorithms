@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from typing import Any
 
-from .common import SolverError, finite
+from shared.common import SolverError, finite
 
 
 def bisection(f, a: float, b: float, tol: float, max_iter: int) -> dict[str, Any]:
